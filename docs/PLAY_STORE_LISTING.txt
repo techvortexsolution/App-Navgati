@@ -1,0 +1,100 @@
+PUMPKHOJ: GOOGLE PLAY STORE LISTING
+Version 1.1.0 (version code 2) · Language: English (India) en-IN
+
+==============================
+APP NAME (Play title, 30/30 characters)
+==============================
+PumpKhoj: CNG & Petrol Near Me
+
+==============================
+PACKAGE NAME (permanent, cannot change after publishing)
+==============================
+com.vortex.pumpkhoj
+
+==============================
+SHORT DESCRIPTION (80/80 characters)
+==============================
+Find CNG, petrol & EV pumps near you. Track mileage & renewals. No ads, no login
+
+==============================
+FULL DESCRIPTION (2875/4000 characters)
+==============================
+Find the nearest CNG station, petrol pump, diesel pump or EV charger in seconds, keep a simple fuel diary, and never miss a PUC or insurance renewal again.
+
+PumpKhoj is completely free. No ads, no sign-in, no in-app purchases. Your fuel logs, vehicles and notes stay on your phone.
+
+⛽ FIND FUEL NEAR YOU
+• 20,000+ fuel stations across India built in, so nearby results and station search work even without internet
+• Petrol, diesel, CNG, LPG and EV charging stations on one map
+• Filter by fuel type and see how many of each are around you
+• Map or list view, sorted by distance
+• One tap to navigate with your favourite maps app
+• Save the stations you use most
+• Search any station, brand or area, offline
+
+📝 PRIVATE STATION NOTES
+• After a visit, note what you found: fuel available, long queue, no fuel, charger not working or closed
+• Add the wait time, and PumpKhoj shows your usual wait for that station in the morning, afternoon, evening and night
+• Notes appear as coloured dots on the map next time. Only you can see them
+
+📊 FUEL LOG & MILEAGE TRACKER
+• Log a fill-up in seconds: quantity, price and total fill each other in
+• Real mileage in km/L, km/kg or km/kWh, using the accurate full-tank-to-full-tank method
+• Cost per km, monthly spend, 6-month chart and fuel mix
+• Eco footprint: CO₂ from your fuel with a simple A+ to D grade
+• Multiple vehicles: car, bike, scooter, auto and truck
+• Export to CSV for Excel or Google Sheets
+
+🔔 RENEWAL REMINDERS
+• PUC, insurance, service, CNG cylinder hydrotest, fitness certificate and tyres
+• Alerts 7 days before, 1 day before, on the due date and when overdue
+• Runs entirely on your phone, with no account needed
+
+🧮 SMART TOOLS THAT WORK OFFLINE
+• Trip cost planner with per-person split
+• CNG vs petrol savings and kit payback
+• EV charging cost and range added
+• Range & refuel: how far you can go and when to refuel
+• Mileage calculator and unit converter
+• Road SOS: one-tap emergency numbers and share your location
+• Eco-driving tips
+
+🎨 MAKE IT YOURS
+• 8 colour themes, light and dark mode, AMOLED black
+• Clean, modern design that fits phones, foldables and tablets
+• Home-screen shortcuts: Log fuel, CNG near me, Road SOS
+
+🔒 PRIVATE BY DESIGN
+• No account, no sign-in, no ads, no ad tracking
+• Vehicles, fuel logs, reminders and notes are stored only on your device
+• Back up everything to a file you choose and restore it on a new phone
+
+GOOD TO KNOW
+• Station data comes from OpenStreetMap, a free map built by volunteers. Fuel types are sometimes estimated from a station's name or brand, so please confirm at the pump. Spotted a mistake? Fix it on OpenStreetMap from inside the app and help every driver.
+• The map needs an internet connection. Station lists and search work offline.
+• PumpKhoj does not show live fuel prices.
+
+Map and station data © OpenStreetMap contributors.
+
+Questions or ideas? Write to us at [SUPPORT EMAIL].
+
+==============================
+RELEASE NOTES / WHAT'S NEW (420/500 characters)
+==============================
+Welcome to PumpKhoj!
+• Find CNG, petrol, diesel, LPG and EV stations near you, even offline
+• Private station notes with wait times
+• Fuel log with real mileage, spend charts and an eco grade
+• PUC, insurance and hydrotest reminders with alerts
+• Trip, CNG savings, EV, range and mileage tools
+• 8 themes, dark mode, backup and restore
+• Daily fuel-saving tips (you can switch them off)
+Free forever. No ads, no sign-in.
+
+==============================
+BEFORE YOU PASTE
+==============================
+• Replace [SUPPORT EMAIL] in the full description with your real support address (also set SUPPORT_EMAIL in the app).
+• Paste into Play Console as plain text: line breaks, • bullets and the section emoji are kept as-is.
+• Play Console also needs a public Privacy Policy URL; host app/src/main/assets/privacy_policy.html on a website.
+• Suggested category: Auto & Vehicles.

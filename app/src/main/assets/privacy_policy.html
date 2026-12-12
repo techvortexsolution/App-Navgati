@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="{{SCHEME}}">
+<style>
+:root{--bg:{{BG}};--surface:{{SURFACE}};--text:{{TEXT}};--muted:{{MUTED}};--primary:{{PRIMARY}};--on-primary:{{ON_PRIMARY}};--accent:{{ACCENT}};--border:{{BORDER}};--chip:{{CHIP}};--on-chip:{{ON_CHIP}}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Roboto,sans-serif;line-height:1.6;font-size:15px}
+.wrap{padding:4px 18px 40px}
+.hero{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;border-radius:24px;padding:22px 20px;margin:6px 0 18px}
+.hero h1{margin:0 0 4px;font-size:24px;line-height:1.25;letter-spacing:-.3px}.hero p{margin:0;opacity:.9;font-size:13px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.pill{background:rgba(255,255,255,.22);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:4px 18px 10px;margin:0 0 12px}
+h2{font-size:16px;margin:14px 0 6px;color:var(--primary);display:flex;align-items:center;gap:10px}
+h2 .n{background:var(--chip);color:var(--on-chip);border-radius:10px;min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+p,li{color:var(--text)}ul{padding-left:20px;margin:6px 0}li{margin:4px 0}.muted{color:var(--muted);font-size:13px}
+a{color:var(--primary);font-weight:600}table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 10px}td,th{border-bottom:1px solid var(--border);padding:8px 4px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}
+.foot{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}
+</style><title>Privacy Policy</title></head><body><div class="wrap">
+<div class="hero"><h1>Your personal data stays on your phone.</h1><p>Privacy Policy · {{APP_NAME}} · Effective 9 December 2026</p>
+<div class="pills"><span class="pill">No account</span><span class="pill">No ads</span><span class="pill">No ad tracking</span><span class="pill">No data selling</span></div></div>
+
+<div class="card"><h2><span class="n">1</span>Who we are</h2>
+<p>{{APP_NAME}} ("the app", "we") is a free fuel-station finder, fuel-expense tracker and vehicle-renewal reminder. The app has no user accounts and no sign-in. It shows no advertising and has no in-app purchases.</p></div>
+
+<div class="card"><h2><span class="n">2</span>What we collect</h2>
+<p><b>We do not collect your name, phone number, email, vehicle numbers, fuel logs, notes or location.</b> We run no servers for user data. The only data that leaves your phone is listed below and in sections 4 and 5.</p>
+<table><tr><th>Data</th><th>Where it lives</th><th>Why</th></tr>
+<tr><td>Vehicles, fuel logs, renewals, saved stations, station notes, settings</td><td>Only on your device (app storage)</td><td>To provide the app's features</td></tr>
+<tr><td>Approximate / precise location</td><td>Used in memory on your device, never stored by us</td><td>To show nearby stations and centre the map</td></tr>
+<tr><td>App usage events (screens opened, features used, e.g. "fuel log saved"), app version, device model, OS version, country derived from IP</td><td>Google Firebase Analytics, linked to a random app-instance ID (not your name or advertising ID)</td><td>To learn which features help and improve the app. You can turn this off</td></tr>
+<tr><td>Crash reports (stack trace, device model, OS, app version, a random installation ID)</td><td>Google Firebase Crashlytics</td><td>To find and fix crashes. You can turn this off</td></tr>
+<tr><td>A push token (random ID for this install)</td><td>Google Firebase Cloud Messaging</td><td>To deliver news &amp; update notifications. You can turn these off</td></tr></table></div>
+
+<div class="card"><h2><span class="n">3</span>Location</h2>
+<p>Location permission is optional. If you allow it, the app reads your location only while you are using it, never in the background. It uses your location to centre the map and to search for nearby stations. Without permission, you can still pan the map and search any area manually.</p></div>
+
+<div class="card"><h2><span class="n">4</span>Third-party services</h2>
+<p>Station search first runs <b>entirely on your device</b>, using an offline station pack built into the app. To show map images and refresh station data, the app also talks directly to free, public OpenStreetMap services:</p>
+<ul><li><b>OpenStreetMap tile servers</b>: map images for the area you are viewing.</li>
+<li><b>Overpass API</b> (overpass-api.de, with one fallback server): only when you tap <i>Refresh from OpenStreetMap</i>, the coordinates and radius of that search are sent to find stations. Answers are cached on your phone for 24 hours. Everyday searches use the station database built into the app and send nothing.</li></ul>
+<p>Like any website, these services can see your device's IP address and the requested area. They do not receive your name, contacts, logs or any identifier from us. See the <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">OSMF Privacy Policy</a>.</p>
+<p><b>Google Firebase</b> (Analytics, Crashlytics, Cloud Messaging) and <b>Google Play</b> (in-app updates) receive the data described in sections 2 and 5. Google processes it under the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security terms</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Advertising-ID collection and ad personalisation are switched off.</p>
+<p>When you tap <i>Navigate</i>, <i>Share</i>, <i>Call</i> or <i>Email</i>, the app hands off to another app you choose, such as Google Maps or your dialer. That app's own privacy policy then applies.</p></div>
+
+<div class="card"><h2><span class="n">4a</span>Notes &amp; notifications</h2>
+<p>Station notes (queue, availability, wait time) are private and stored only on your phone; they are never uploaded or shared.</p>
+<ul><li><b>Renewal alerts</b> and <b>Daily tips</b> (9:30 am and 6:30 pm) are scheduled and shown entirely on your phone.</li>
+<li><b>News &amp; updates</b> are push notifications sent through Firebase Cloud Messaging to everyone who has them switched on. We do not send personalised or location-based pushes.</li>
+<li><b>App updates</b>: the app asks Google Play whether a newer version is available and can show an update prompt.</li></ul>
+<p>Each of these can be turned off in Settings or in your phone's notification settings.</p></div>
+
+<div class="card"><h2><span class="n">5</span>Analytics, crash reports, ads &amp; cookies</h2>
+<p>The app uses <b>Firebase Analytics</b> and <b>Firebase Crashlytics</b> to understand feature usage and fix crashes. Events never include your search text, coordinates, station notes, vehicle numbers or fuel log contents. The data is pseudonymous (tied to a random ID, not to you), is not sold, and is not used for advertising.</p>
+<p><b>Turn it off any time:</b> Settings → <i>Share usage &amp; crash reports</i>. Collection stops immediately on this phone.</p>
+<p>There are <b>no ads</b>, no advertising SDKs, no advertising ID and no tracking cookies.</p></div>
+
+<div class="card"><h2><span class="n">6</span>Backup, export &amp; deletion</h2>
+<ul><li><b>Back up everything</b>: Settings → Back up everything writes one JSON file to a location <i>you</i> pick (for example your phone storage or Drive). Restore reads that file back. We never see it.</li>
+<li><b>Export</b>: Settings → Export fuel logs (CSV) creates a file that you share wherever you choose.</li>
+<li><b>Backup</b>: if Android backup is enabled on your phone, your app data may be included in <i>your own</i> Google device backup, under your Google account.</li>
+<li><b>Delete</b>: Settings → Clear all data, or uninstall the app, removes everything permanently.</li></ul></div>
+
+<div class="card"><h2><span class="n">7</span>Children</h2>
+<p>The app is a general-audience utility for vehicle owners. It is not directed at children under 13 and does not knowingly collect data from children.</p></div>
+
+<div class="card"><h2><span class="n">8</span>Your rights</h2>
+<p>Your vehicles, logs, renewals and notes stay on your device and under your control: view, export or delete them at any time without asking us. You can stop analytics and crash reporting in Settings, and uninstalling the app deletes its random IDs. Firebase keeps analytics data for a limited period and then deletes it automatically. To ask about or delete diagnostics data, email us. This is consistent with India's Digital Personal Data Protection Act, 2023, the GDPR and similar laws.</p></div>
+
+<div class="card"><h2><span class="n">9</span>Changes &amp; contact</h2>
+<p>If this policy changes, the new version will ship inside an app update, with a new effective date. For questions, email <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>.</p></div>
+<div class="foot">{{APP_NAME}} v{{VERSION}} · Map data © OpenStreetMap contributors</div>
+</div></body></html>

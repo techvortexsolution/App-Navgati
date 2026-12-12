@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="log_fuel" android:enabled="true" android:icon="@drawable/sc_log"
+        android:shortcutShortLabel="@string/sc_log_short" android:shortcutLongLabel="@string/sc_log_long">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.vortex.pumpkhoj"
+            android:targetClass="com.vortex.pumpkhoj.MainActivity">
+            <extra android:name="nav_screen" android:value="addlog" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="near_cng" android:enabled="true" android:icon="@drawable/sc_cng"
+        android:shortcutShortLabel="@string/sc_cng_short" android:shortcutLongLabel="@string/sc_cng_long">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.vortex.pumpkhoj"
+            android:targetClass="com.vortex.pumpkhoj.MainActivity">
+            <extra android:name="nav_fuel" android:value="CNG" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="road_sos" android:enabled="true" android:icon="@drawable/sc_sos"
+        android:shortcutShortLabel="@string/sc_sos_short" android:shortcutLongLabel="@string/sc_sos_long">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.vortex.pumpkhoj"
+            android:targetClass="com.vortex.pumpkhoj.MainActivity">
+            <extra android:name="nav_screen" android:value="tool:SOS" />
+        </intent>
+    </shortcut>
+</shortcuts>

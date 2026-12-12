@@ -1,0 +1,16 @@
+<resources>
+    <!-- Brand name: change here only. See docs/POLISH_PLAN.md for naming options. -->
+    <string name="app_name">PumpKhoj</string>
+    <string name="sc_log_short">Log fuel</string>
+    <string name="sc_log_long">Log a fill-up</string>
+    <string name="sc_cng_short">Nearby CNG</string>
+    <string name="sc_cng_long">Find CNG stations nearby</string>
+    <string name="sc_sos_short">Road SOS</string>
+    <string name="sc_sos_long">Emergency helplines</string>
+    <string name="channel_renewals">Renewal alerts</string>
+    <string name="channel_renewals_desc">Reminders for PUC, insurance, hydrotest and other renewals</string>
+    <string name="channel_tips">Daily tips</string>
+    <string name="channel_tips_desc">A short fuel-saving tip at 9:30 am and 6:30 pm</string>
+    <string name="channel_news">News &amp; updates</string>
+    <string name="channel_news_desc">Occasional announcements and app updates from PumpKhoj</string>
+</resources>

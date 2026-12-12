@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "284305044087",
+    "project_id": "app-pumpkhoj",
+    "storage_bucket": "app-pumpkhoj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:284305044087:android:590102d3c0fca9d5a7cc72",
+        "android_client_info": {
+          "package_name": "com.vortex.pumpkhoj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcseb7PB_2jVloSRXmiYgpkeGMbjmXCAQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
